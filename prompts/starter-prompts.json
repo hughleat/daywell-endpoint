@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "prompts": [
+    {
+      "id": "food-diary",
+      "title": "Start a food diary",
+      "summary": "Log meals quickly and see the patterns that matter to you.",
+      "message": "Help me set up a food diary that fits my goals. Ask what I want to change and which details are worth tracking. Start with meal, portion and date, and suggest fields like calories, protein, fibre or sodium only if useful to me. Make it easy to log meals by text or photo, label estimates and offer shortcuts for foods I eat often. Create a page with a daily summary, a simple trend chart when there’s enough data, and a table for reviewing entries. Let's agree on what to track before adding targets."
+    },
+    {
+      "id": "exercise",
+      "title": "Build an exercise routine",
+      "summary": "Plan workouts that fit your life and track your progress.",
+      "message": "Help me build an exercise routine I can stick with. Ask what I enjoy, what I want to improve, what equipment and time I have, and any limits I want you to work around. Let me log a workout quickly in chat. Make a page that shows my next workout and a simple progress chart using measures I care about."
+    },
+    {
+      "id": "sleep",
+      "title": "Understand my sleep",
+      "summary": "Build a simple sleep log and look for useful patterns.",
+      "message": "Coach me on improving my sleep routine. Ask what I want to improve and what my typical week looks like. Help me log just a few useful details, such as bedtime, wake time and how rested I feel. When there’s enough data, show me a weekly view and help me choose one small change to try."
+    },
+    {
+      "id": "caffeine",
+      "title": "Track my caffeine",
+      "summary": "Log what you drink and see when you tend to reach for it.",
+      "message": "Help me track caffeine. Ask what I drink often and what I'd like to learn. Make it easy to log the drink, size and time, distinguish known amounts from estimates, and offer shortcuts for my usual drinks. Give me a page showing daily totals and when I usually have caffeine."
+    },
+    {
+      "id": "habit",
+      "title": "Make a habit stick",
+      "summary": "Turn something you want to do into a manageable routine.",
+      "message": "Help me build a habit I’ve been putting off. Ask what I want to do, why it matters and what usually gets in the way. Help me choose a version small enough for a busy day and a simple way to check it off. Ask what kind of reminder or check-in would actually help me."
+    }
+  ]
+}
